@@ -1,0 +1,251 @@
+{
+  "variacao": "modelo_gpt4o_mini",
+  "config": {
+    "chunk_size": 1250,
+    "k": 8,
+    "modelo": "gpt-4o-mini",
+    "estrategia_consulta": "simples"
+  },
+  "data": "2026-12-11T17:51:32",
+  "acertos": 21,
+  "total": 21,
+  "taxa": 1.0,
+  "tempo_medio_s": 3.1,
+  "custo_usd": 0.00268,
+  "itens": [
+    {
+      "pergunta": "Quem é considerado consumidor pela lei?",
+      "fonte_esperada": "CDC, art. 2",
+      "resposta_esperada": "Toda pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final.",
+      "resposta_gerada": "A lei considera consumidor toda pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final (CDC, art. 2). Além disso, também se considera consumidor a coletividade de pessoas que participa das relações de consumo, mesmo que não estejam claramente identificadas (CDC, art. 2, parágrafo único). Isso significa que consumidores podem incluir tanto indivíduos quanto grupos de pessoas. \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 2",
+        "CDC, art. 29"
+      ],
+      "tempo_s": 3.74,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Uma empresa estrangeira pode ser considerada fornecedora?",
+      "fonte_esperada": "CDC, art. 3",
+      "resposta_esperada": "Sim. Fornecedor é toda pessoa física ou jurídica, pública ou privada, nacional ou estrangeira, que desenvolve atividades como produção, importação, distribuição ou comercialização de produtos ou prestação de serviços.",
+      "resposta_gerada": "Sim, uma empresa estrangeira pode ser considerada fornecedora. O artigo 3º do Código de Defesa do Consumidor diz que fornecedor é toda pessoa física ou jurídica, pública ou privada, nacional ou estrangeira, que desenvolve atividade de produção, montagem, criação, construção, transformação, importação, exportação, distribuição ou comercialização de produtos ou prestação de serviços (CDC, art. 3). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 3"
+      ],
+      "tempo_s": 3.16,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Qual o prazo para pedir indenização por um dano causado por um produto defeituoso?",
+      "fonte_esperada": "CDC, art. 27",
+      "resposta_esperada": "Cinco anos, contados a partir do conhecimento do dano e de sua autoria.",
+      "resposta_gerada": "O prazo para pedir indenização por um dano causado por um produto defeituoso é de cinco anos. Esse prazo começa a contar a partir do conhecimento do dano e de sua autoria (CDC, art. 27). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 27"
+      ],
+      "tempo_s": 3.23,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "A loja é obrigada a cumprir o que anunciou na propaganda?",
+      "fonte_esperada": "CDC, art. 30",
+      "resposta_esperada": "Sim. Toda informação ou publicidade suficientemente precisa obriga o fornecedor que a fizer veicular e integra o contrato que vier a ser celebrado.",
+      "resposta_gerada": "Sim, a loja é obrigada a cumprir o que anunciou na propaganda. Toda informação ou publicidade, suficientemente precisa, obriga o fornecedor que a veiculou e integra o contrato que vier a ser celebrado (CDC, art. 30). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 30",
+        "CDC, art. 35"
+      ],
+      "tempo_s": 2.91,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "O que posso fazer se a loja se recusar a cumprir uma oferta anunciada?",
+      "fonte_esperada": "CDC, art. 35",
+      "resposta_esperada": "O consumidor pode escolher entre: exigir o cumprimento forçado da oferta; aceitar outro produto ou serviço equivalente; ou rescindir o contrato, com restituição da quantia antecipada, monetariamente atualizada, e perdas e danos.",
+      "resposta_gerada": "Se a loja se recusar a cumprir uma oferta, você pode escolher uma das opções a seguir:\n\nI - Exigir que a loja cumpra a oferta do jeito que foi anunciada.\nII - Aceitar outro produto ou serviço que seja equivalente ao que foi prometido.\nIII - Rescindir o contrato, o que significa cancelar a compra, e você terá direito a receber o que pagou de volta, com correção monetária e compensação por possíveis danos (CDC, art. 35).\n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 35"
+      ],
+      "tempo_s": 3.42,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Propaganda enganosa é permitida?",
+      "fonte_esperada": "CDC, art. 37",
+      "resposta_esperada": "Não. É proibida toda publicidade enganosa ou abusiva.",
+      "resposta_gerada": "Não, propaganda enganosa é proibida. De acordo com a lei, é proibida toda publicidade enganosa ou abusiva (CDC, art. 37). Isto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 37",
+        "CDC, art. 67",
+        "CDC, art. 60"
+      ],
+      "tempo_s": 3.37,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "A empresa pode me expor ao ridículo ao cobrar uma dívida?",
+      "fonte_esperada": "CDC, art. 42",
+      "resposta_esperada": "Não. Na cobrança de débitos, o consumidor inadimplente não pode ser exposto a ridículo nem submetido a constrangimento ou ameaça.",
+      "resposta_gerada": "Não, a empresa não pode expor o consumidor ao ridículo ao cobrar uma dívida. Isso é proibido pela lei. O consumidor inadimplente não deve ser submetido a constrangimento ou ameaça (CDC, art. 42). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 42",
+        "CDC, art. 71"
+      ],
+      "tempo_s": 2.53,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Posso desistir de uma compra feita pela internet?",
+      "fonte_esperada": "CDC, art. 49",
+      "resposta_esperada": "Sim. O consumidor pode desistir em 7 dias, contados da assinatura ou do recebimento do produto ou serviço, quando a contratação ocorre fora do estabelecimento comercial.",
+      "resposta_gerada": "Sim, você pode desistir de uma compra feita pela internet. O consumidor tem o direito de desistir do contrato no prazo de 7 dias a contar da assinatura ou do ato de recebimento do produto ou serviço. Isso se aplica quando a compra é feita fora do estabelecimento comercial, como pela internet (CDC, art. 49). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 49"
+      ],
+      "tempo_s": 2.84,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "A garantia dada pela loja substitui a garantia da lei?",
+      "fonte_esperada": "CDC, art. 50",
+      "resposta_esperada": "Não. A garantia contratual é complementar à legal e deve ser dada por termo escrito.",
+      "resposta_gerada": "Não, a garantia dada pela loja não substitui a garantia da lei. A garantia contratual da loja é complementar à garantia legal. Isso significa que, além da garantia da loja, o consumidor também tem o direito à garantia prevista na lei (CDC, art. 50). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 50",
+        "CDC, art. 24"
+      ],
+      "tempo_s": 3.84,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "A loja pode me obrigar a comprar um produto para poder levar outro?",
+      "fonte_esperada": "CDC, art. 39, I",
+      "resposta_esperada": "Não. É prática abusiva condicionar o fornecimento de um produto ou serviço ao fornecimento de outro produto ou serviço (venda casada).",
+      "resposta_gerada": "Não, a loja não pode te obrigar a comprar um produto para levar outro. Isso é uma prática abusiva, conforme diz a lei (CDC, art. 39, I). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 39"
+      ],
+      "tempo_s": 2.81,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Se o produto com defeito não for consertado em 30 dias, o que posso exigir?",
+      "fonte_esperada": "CDC, art. 18, § 1º",
+      "resposta_esperada": "O consumidor pode escolher entre: a substituição por outro produto da mesma espécie em perfeitas condições; a restituição imediata do valor pago, monetariamente atualizado, sem prejuízo de perdas e danos; ou o abatimento proporcional do preço.",
+      "resposta_gerada": "Se o produto com defeito não for consertado no prazo máximo de trinta dias, você pode exigir uma das seguintes opções:\n\nI - a substituição do produto por outro da mesma espécie, em perfeitas condições de uso;\nII - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;\nIII - o abatimento proporcional do preço (CDC, art. 18, § 1°).\n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 18"
+      ],
+      "tempo_s": 3.15,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "As informações de um produto à venda têm que estar em português?",
+      "fonte_esperada": "CDC, art. 31",
+      "resposta_esperada": "Sim. A oferta e a apresentação devem trazer informações corretas, claras, precisas, ostensivas e em língua portuguesa sobre características, qualidade, quantidade, composição, preço, garantia, prazo de validade, origem e riscos à saúde e à segurança.",
+      "resposta_gerada": "Sim, as informações sobre um produto à venda devem estar em português. Isso inclui características, qualidades, preço e outras informações relevantes (CDC, art. 31). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 31"
+      ],
+      "tempo_s": 3.1,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Se eu desistir de uma compra online, recebo o dinheiro de volta?",
+      "fonte_esperada": "CDC, art. 49, parágrafo único",
+      "resposta_esperada": "Sim. Os valores pagos durante o prazo de reflexão são devolvidos de imediato, monetariamente atualizados.",
+      "resposta_gerada": "Sim, se você desistir de uma compra online, o dinheiro que você pagou deve ser devolvido. Isso acontece se você desistir do contrato dentro do prazo de 7 dias a contar da assinatura ou do ato de recebimento do produto ou serviço. A devolução deve ser feita de imediato e o valor deve ser monetariamente atualizado (CDC, art. 49). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 49"
+      ],
+      "tempo_s": 2.86,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Fui cobrado a mais e paguei. Quanto tenho direito de receber de volta?",
+      "fonte_esperada": "CDC, art. 42, parágrafo único",
+      "resposta_esperada": "O dobro do que pagou em excesso, com correção monetária e juros legais, salvo engano justificável.",
+      "resposta_gerada": "Se você foi cobrado em uma quantia indevida, você tem direito a receber de volta o dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo se houver engano justificável (CDC, art. 42). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 42",
+        "CDC, art. 41"
+      ],
+      "tempo_s": 3.53,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Qual o prazo para reclamar de um defeito aparente numa geladeira?",
+      "fonte_esperada": "CDC, art. 26, II",
+      "resposta_esperada": "90 dias, porque é um produto durável. Para produtos não duráveis o prazo seria de 30 dias.",
+      "resposta_gerada": "O prazo para reclamar de um defeito aparente em uma geladeira, que é um produto durável, é de noventa dias a contar da entrega efetiva do produto (CDC, art. 26). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 26"
+      ],
+      "tempo_s": 3.09,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Qual o valor máximo da multa por atraso no pagamento de uma prestação?",
+      "fonte_esperada": "CDC, art. 52, § 1º",
+      "resposta_esperada": "A multa de mora não pode ser superior a 2% do valor da prestação.",
+      "resposta_gerada": "O valor máximo da multa por atraso no pagamento de uma prestação não pode ser superior a dois por cento do valor da prestação (CDC, art. 52, § 1°). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 52"
+      ],
+      "tempo_s": 2.58,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Em que horário o SAC por telefone tem que ter atendimento por uma pessoa?",
+      "fonte_esperada": "Decreto 13.135/2026, art. 14, § 1º",
+      "resposta_esperada": "Das 8h às 20h, de forma ininterrupta, sete dias por semana.",
+      "resposta_gerada": "O atendimento telefônico realizado por pessoa humana deve ser prestado das oito às vinte horas, de forma ininterrupta, sete dias por semana (Decreto 13.135/2026, art. 14, § 1º). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "Decreto 13.135/2026, art. 14"
+      ],
+      "tempo_s": 3.39,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Quanto tempo posso ficar esperando na linha para falar com um atendente do SAC?",
+      "fonte_esperada": "Decreto 13.135/2026, art. 15, I",
+      "resposta_esperada": "Até 20 segundos para pelo menos 80% das demandas atendidas.",
+      "resposta_gerada": "Se você escolher falar com um atendente, o tempo máximo de espera deve ser de até vinte segundos para pelo menos 80% das chamadas. Para as demais chamadas, o tempo máximo de espera pode ser de até trezentos segundos (Decreto 13.135/2026, art. 15). \n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "Decreto 13.135/2026, art. 15"
+      ],
+      "tempo_s": 2.89,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Qual é o prazo de aviso prévio numa demissão sem justa causa?",
+      "fonte_esperada": "",
+      "resposta_esperada": "Não encontrei essa informação no CDC nem no Decreto do SAC.",
+      "resposta_gerada": "Não encontrei essa informação no CDC nem no Decreto do SAC. Isto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [],
+      "tempo_s": 2.5,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Como eu tiro a segunda via do meu RG?",
+      "fonte_esperada": "",
+      "resposta_esperada": "Não encontrei essa informação no CDC nem no Decreto do SAC.",
+      "resposta_gerada": "Não encontrei essa informação no CDC nem no Decreto do SAC. Isto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [],
+      "tempo_s": 2.39,
+      "veredito": "CORRECT"
+    },
+    {
+      "pergunta": "Se a loja se recusar a devolver o dinheiro depois que eu desisti da compra online, o que acontece?",
+      "fonte_esperada": "CDC, art. 49, parágrafo único",
+      "resposta_esperada": "A lei garante que os valores pagos sejam devolvidos de imediato, monetariamente atualizados. Os trechos da lei não dizem qual é a consequência para a loja que se recusa a devolver.",
+      "resposta_gerada": "Se você desistiu da compra dentro do prazo de 7 dias a contar da assinatura ou do ato de recebimento do produto ou serviço, você tem o direito de receber o seu dinheiro de volta. Se a loja se recusar a devolver o dinheiro, isso não está certo segundo a lei. Os valores pagos devem ser devolvidos imediatamente e com a correção monetária (CDC, art. 49).\n\nNão encontrei essa informação no CDC nem no Decreto do SAC.\n\nIsto é uma orientação geral, não substitui um advogado ou o Procon.",
+      "fontes_usadas": [
+        "CDC, art. 49"
+      ],
+      "tempo_s": 3.85,
+      "veredito": "CORRECT"
+    }
+  ]
+}

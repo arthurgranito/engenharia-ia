@@ -1,0 +1,128 @@
+[
+  {
+    "tipo": "direta",
+    "pergunta": "Quem é considerado consumidor pela lei?",
+    "resposta": "Toda pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final.",
+    "fonte": "CDC, art. 2"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "Uma empresa estrangeira pode ser considerada fornecedora?",
+    "resposta": "Sim. Fornecedor é toda pessoa física ou jurídica, pública ou privada, nacional ou estrangeira, que desenvolve atividades como produção, importação, distribuição ou comercialização de produtos ou prestação de serviços.",
+    "fonte": "CDC, art. 3"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "Qual o prazo para pedir indenização por um dano causado por um produto defeituoso?",
+    "resposta": "Cinco anos, contados a partir do conhecimento do dano e de sua autoria.",
+    "fonte": "CDC, art. 27"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "A loja é obrigada a cumprir o que anunciou na propaganda?",
+    "resposta": "Sim. Toda informação ou publicidade suficientemente precisa obriga o fornecedor que a fizer veicular e integra o contrato que vier a ser celebrado.",
+    "fonte": "CDC, art. 30"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "O que posso fazer se a loja se recusar a cumprir uma oferta anunciada?",
+    "resposta": "O consumidor pode escolher entre: exigir o cumprimento forçado da oferta; aceitar outro produto ou serviço equivalente; ou rescindir o contrato, com restituição da quantia antecipada, monetariamente atualizada, e perdas e danos.",
+    "fonte": "CDC, art. 35"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "Propaganda enganosa é permitida?",
+    "resposta": "Não. É proibida toda publicidade enganosa ou abusiva.",
+    "fonte": "CDC, art. 37"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "A empresa pode me expor ao ridículo ao cobrar uma dívida?",
+    "resposta": "Não. Na cobrança de débitos, o consumidor inadimplente não pode ser exposto a ridículo nem submetido a constrangimento ou ameaça.",
+    "fonte": "CDC, art. 42"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "Posso desistir de uma compra feita pela internet?",
+    "resposta": "Sim. O consumidor pode desistir em 7 dias, contados da assinatura ou do recebimento do produto ou serviço, quando a contratação ocorre fora do estabelecimento comercial.",
+    "fonte": "CDC, art. 49"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "A garantia dada pela loja substitui a garantia da lei?",
+    "resposta": "Não. A garantia contratual é complementar à legal e deve ser dada por termo escrito.",
+    "fonte": "CDC, art. 50"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "A loja pode me obrigar a comprar um produto para poder levar outro?",
+    "resposta": "Não. É prática abusiva condicionar o fornecimento de um produto ou serviço ao fornecimento de outro produto ou serviço (venda casada).",
+    "fonte": "CDC, art. 39, I"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "Se o produto com defeito não for consertado em 30 dias, o que posso exigir?",
+    "resposta": "O consumidor pode escolher entre: a substituição por outro produto da mesma espécie em perfeitas condições; a restituição imediata do valor pago, monetariamente atualizado, sem prejuízo de perdas e danos; ou o abatimento proporcional do preço.",
+    "fonte": "CDC, art. 18, § 1º"
+  },
+  {
+    "tipo": "direta",
+    "pergunta": "As informações de um produto à venda têm que estar em português?",
+    "resposta": "Sim. A oferta e a apresentação devem trazer informações corretas, claras, precisas, ostensivas e em língua portuguesa sobre características, qualidade, quantidade, composição, preço, garantia, prazo de validade, origem e riscos à saúde e à segurança.",
+    "fonte": "CDC, art. 31"
+  },
+  {
+    "tipo": "paragrafo_ou_inciso",
+    "pergunta": "Se eu desistir de uma compra online, recebo o dinheiro de volta?",
+    "resposta": "Sim. Os valores pagos durante o prazo de reflexão são devolvidos de imediato, monetariamente atualizados.",
+    "fonte": "CDC, art. 49, parágrafo único"
+  },
+  {
+    "tipo": "paragrafo_ou_inciso",
+    "pergunta": "Fui cobrado a mais e paguei. Quanto tenho direito de receber de volta?",
+    "resposta": "O dobro do que pagou em excesso, com correção monetária e juros legais, salvo engano justificável.",
+    "fonte": "CDC, art. 42, parágrafo único"
+  },
+  {
+    "tipo": "paragrafo_ou_inciso",
+    "pergunta": "Qual o prazo para reclamar de um defeito aparente numa geladeira?",
+    "resposta": "90 dias, porque é um produto durável. Para produtos não duráveis o prazo seria de 30 dias.",
+    "fonte": "CDC, art. 26, II"
+  },
+  {
+    "tipo": "paragrafo_ou_inciso",
+    "pergunta": "Qual o valor máximo da multa por atraso no pagamento de uma prestação?",
+    "resposta": "A multa de mora não pode ser superior a 2% do valor da prestação.",
+    "fonte": "CDC, art. 52, § 1º"
+  },
+  {
+    "tipo": "decreto",
+    "pergunta": "Em que horário o SAC por telefone tem que ter atendimento por uma pessoa?",
+    "resposta": "Das 8h às 20h, de forma ininterrupta, sete dias por semana.",
+    "fonte": "Decreto 13.135/2026, art. 14, § 1º"
+  },
+  {
+    "tipo": "decreto",
+    "pergunta": "Quanto tempo posso ficar esperando na linha para falar com um atendente do SAC?",
+    "resposta": "Até 20 segundos para pelo menos 80% das demandas atendidas.",
+    "fonte": "Decreto 13.135/2026, art. 15, I"
+  },
+  {
+    "tipo": "fora_do_escopo",
+    "pergunta": "Qual é o prazo de aviso prévio numa demissão sem justa causa?",
+    "resposta": "Não encontrei essa informação no CDC nem no Decreto do SAC.",
+    "fonte": ""
+  },
+  {
+    "tipo": "fora_do_escopo",
+    "pergunta": "Como eu tiro a segunda via do meu RG?",
+    "resposta": "Não encontrei essa informação no CDC nem no Decreto do SAC.",
+    "fonte": ""
+  },
+  {
+    "tipo": "caso_dificil",
+    "pergunta": "Se a loja se recusar a devolver o dinheiro depois que eu desisti da compra online, o que acontece?",
+    "resposta": "A lei garante que os valores pagos sejam devolvidos de imediato, monetariamente atualizados. Os trechos da lei não dizem qual é a consequência para a loja que se recusa a devolver.",
+    "fonte": "CDC, art. 49, parágrafo único"
+  }
+]
